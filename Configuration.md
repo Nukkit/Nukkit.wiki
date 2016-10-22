@@ -29,6 +29,4 @@ server.properties is the file which stores the settings for your Nukkit Server.
 | __spawn-protection__ | integer | 16 | Determines the radius of the spawn protection. Only OPs will be able to place/break blocks inside. _Note: Setting this to 0 will not disable spawn protection. 0 will protect the single block at the spawn point. You can disable this using -1 as the value._ |
 | __view-distance__ | integer | 10 | Sets the amount of world data the server sends the client, measured in chunks in each direction of the player. |
 | __white-list__ | boolean | false | Enables or disables whitelisting. |
-| __upnp-forwarding__ | boolean | false | __Only available on Windows.__ Tries UPnP automatic port forwarding. |
 | __memory-limit__ | integer (plus unit suffix) | _128M_ | Maximum memory that the server will allocate. __The server won't work correctly with less than 128M__ |
-| __enable-advanced-cache__ | boolean | false | Enables advanced caching features. This requires more memory than normal. |
