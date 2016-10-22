@@ -1,3 +1,4 @@
+```properties
 motd=Nukkit Server For Minecraft: PE
 server-port=19132
 server-ip=0.0.0.0
@@ -6,7 +7,6 @@ white-list=off
 announce-player-achievements=on
 spawn-protection=16
 max-players=20
-```properties
 allow-flight=off
 spawn-animals=on
 spawn-mobs=on
