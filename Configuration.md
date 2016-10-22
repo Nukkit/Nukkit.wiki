@@ -1,3 +1,5 @@
+You can edit the settings of your server using the server.properties file which is generated when you first run the server.
+
 ```properties
 motd=Nukkit Server For Minecraft: PE
 server-port=19132
