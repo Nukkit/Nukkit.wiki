@@ -1,3 +1,5 @@
+If you want to change some advanced settings in your server open nukkit.yml
+
 ```yaml
 # Advanced configuration file for Nukkit
 # Some of these settings are safe, others can break your server if modified incorrectly
