@@ -1,11 +1,6 @@
 
 server.properties is the file which stores the settings for your Nukkit Server.
-
-## Server Properties
-
-
-#Properties Config file
-motd=Nukkit Server For Minecraft: PE
+`motd=Nukkit Server For Minecraft: PE
 server-port=19132
 server-ip=0.0.0.0
 view-distance=10
@@ -28,4 +23,4 @@ level-type=DEFAULT
 enable-query=on
 enable-rcon=off
 rcon.password=
-auto-save=on
+auto-save=on`
