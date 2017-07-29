@@ -8,3 +8,7 @@ This example plugin shows the Nukkit API, so it is easy to learn from.
 [nukkit.ru](http://www.nukkit.ru) is a great place to get plugins for your Nukkit Server. Here I am going to list some good plugins that server owners should use:
 
 1. [World Edit](http://nukkit.ru/resources/worldedit.103/) --- Great world editing tool
+
+## API Documentation
+Documentation of Nukkit can be found here:
+https://ci.incursio.net/job/Nukkit/javadoc/
