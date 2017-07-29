@@ -2,7 +2,9 @@
 
 ###### Commands
 [/version](#version)
+
 [/plugins](#plugins)
+
 [/seed](#seed)
 
 ***
