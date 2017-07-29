@@ -1,11 +1,9 @@
 > This page still requires work.
 
 ###### Commands
-[/version](#version)
-
-[/plugins](#plugins)
-
-[/seed](#seed)
+ - [/version](#version)
+ - [/plugins](#plugins)
+ - [/seed](#seed)
 
 ***
 
