@@ -11,4 +11,4 @@ This example plugin shows the Nukkit API, so it is easy to learn from.
 
 ## API Documentation
 Documentation of Nukkit can be found here:
-https://ci.incursio.net/job/Nukkit/javadoc/
+https://ci.potestas.xyz/job/Nukkit/javadoc/
