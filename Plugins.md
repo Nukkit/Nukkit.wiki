@@ -1,5 +1,5 @@
 ## Creating Plugins
-Because of how Nukkit is Structured, it is easy to make plugins for it. If you would like to start, you should check out the example plugin [here.](https://github.com/Nukkit/ExamplePlugin)
+Because of how Nukkit is Structured, it is easy to make plugins for it. If you would like to start, you should check out the example plugin [here.](https://github.com/NukkitX/ExamplePlugin)
 
 This example plugin shows the Nukkit API, so it is easy to learn from.
 
@@ -11,4 +11,4 @@ This example plugin shows the Nukkit API, so it is easy to learn from.
 
 ## API Documentation
 Documentation of Nukkit can be found here:
-https://ci.potestas.xyz/job/Nukkit/javadoc/
+https://ci.nukkitx.com/job/Nukkit%20Javadoc/javadoc/
