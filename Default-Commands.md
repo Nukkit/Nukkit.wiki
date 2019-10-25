@@ -4,6 +4,7 @@
  - [/version](#version)
  - [/plugins](#plugins)
  - [/seed](#seed)
+ - [/gamemode](#gamemode)
 
 ***
 
@@ -39,4 +40,15 @@
 
 **Permission:** `nukkit.command.seed`
 
+***
 
+### Gamemode
+
+**Description:** Change player's gamemode
+
+**Command:** `gamemode`
+
+**Permission:** `nukkit.command.gamemode`
+
+**Usage**
+`/gamemode <type> <player:target>`
